@@ -8,13 +8,13 @@
 
 ---
 
-### Current release 20261208:
+### Current release 20261209:
 
 | Component | Version |
 | :--- | :--- |
 | **Plasma** | 6.8.4-1.1 |
 | **KDE Framework** | 6.32.0-1.2 |
 | **Qt** | 6.12.1-1.2 |
-| **Kernel** | 7.3.7-1.2 |
+| **Kernel** | 7.3.8-1.1 |
 | **GNOME** | 51.2-1.1 |
 | **XFCE** | 4.20.4-1.5 |
