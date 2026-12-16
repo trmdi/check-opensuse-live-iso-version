@@ -8,7 +8,7 @@
 
 ---
 
-### Current release 20261214:
+### Current release 20261215:
 
 | Component | Version |
 | :--- | :--- |
@@ -16,5 +16,5 @@
 | **KDE Framework** | 6.33.0-1.1 |
 | **Qt** | 6.12.1-1.2 |
 | **Kernel** | 7.3.8-1.1 |
-| **GNOME** | 51.2-1.1 |
+| **GNOME** | 51.2-1.2 |
 | **XFCE** | 4.20.4-1.5 |
