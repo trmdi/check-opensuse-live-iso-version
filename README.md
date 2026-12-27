@@ -8,7 +8,7 @@
 
 ---
 
-### Current release 20261225:
+### Current release 20261226:
 
 | Component | Version |
 | :--- | :--- |
